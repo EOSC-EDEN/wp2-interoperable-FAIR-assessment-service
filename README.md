@@ -31,17 +31,17 @@ The service builds on and extends F-UJI, preserving compatibility with existing 
 
 Both the existing F-UJI API and the OSTrails-compliant API are made available through the service, with separate Swagger UI / OpenAPI documentation.
 
-Since this repository does not contain any code—as the project is intended to be fully integrated into F-UJI—it only includes specific documentation and customizations.
+This repository does not contain any code - as the project is intended to be fully integrated into F-UJI - it only includes specific documentation and customizations.
 
 You can find the underlying source code and base files in the main project:
 
-[Click here for F-UJI](https://github.com/pangaea-data-publisher/fuji)
+📁 [F-UJI](https://github.com/pangaea-data-publisher/fuji) **↗
 
 ## Scope
 
 The service focuses on interoperable FAIR assessment, offline validation of metadata and research data packages, and efficient bulk assessment of online resources.
 
-It does not introduce new FAIR metrics or support bulk assessment of uploaded files and packages.
+It does not introduce new FAIR metrics.
 
 ## Project Status
 
